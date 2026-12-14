@@ -1,0 +1,19 @@
+<Application x:Class="PhoneLink.Desktop.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             StartupUri="MainWindow.xaml">
+    <Application.Resources>
+        <SolidColorBrush x:Key="WindowBackground" Color="#0B1220"/>
+        <SolidColorBrush x:Key="PanelBackground" Color="#111C2E"/>
+        <SolidColorBrush x:Key="AccentBrush" Color="#36D6B5"/>
+        <SolidColorBrush x:Key="MutedBrush" Color="#91A4BC"/>
+        <Style TargetType="Button">
+            <Setter Property="Foreground" Value="#07131B"/>
+            <Setter Property="Background" Value="{StaticResource AccentBrush}"/>
+            <Setter Property="BorderThickness" Value="0"/>
+            <Setter Property="Padding" Value="14,9"/>
+            <Setter Property="FontWeight" Value="SemiBold"/>
+            <Setter Property="Cursor" Value="Hand"/>
+        </Style>
+    </Application.Resources>
+</Application>
